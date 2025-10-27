@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sederhana</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #0078d7;
+            color: white;
+            padding: 20px;
+        }
+        img {
+            width: 150px;
+            border-radius: 50%;
+            margin-top: 20px;
+        }
+        section {
+            padding: 20px;
+        }
+        a {
+            color: #0078d7;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Profil Saya</h1>
+    </header>
+
+    <section>
+        <img src="https://via.placeholder.com/150" alt="Foto Profil">
+        <h2>Ryo yamada</h2>
+        <p>Halo! Saya seorang pelajar yang suka belajar coding 💻 dan desain 🎨 selebew,hidup joke cow we.</p>
+        <p>Hubungi saya di <a href="mailto:ryosuke@example.com">ryp@example.com</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Ryo. Semua hak dilindungi.</p>
+    </footer>
+
+</body>
+</html>
